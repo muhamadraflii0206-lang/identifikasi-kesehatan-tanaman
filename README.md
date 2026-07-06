@@ -6,8 +6,6 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/447f191c-4def-42c5-a49d-a28989ec63c8
-
 ## Run Locally
 
 **Prerequisites:**  Node.js
@@ -18,3 +16,5 @@ View your app in AI Studio: https://ai.studio/apps/447f191c-4def-42c5-a49d-a2898
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+link web : https://identifikasi-kesehatan-tanaman-271667158387.asia-southeast1.run.app
