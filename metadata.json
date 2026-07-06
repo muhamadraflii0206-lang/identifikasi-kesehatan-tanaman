@@ -1,0 +1,6 @@
+{
+  "name": "Identifikasi Kesehatan Tanaman",
+  "description": "Sistem Identifikasi Kesehatan Tanaman (Sehat/Sakit) Berbasis Pengolahan Citra Digital otomatis menggunakan pengolahan citra kanvas (grayscale, segmentasi HSV, deteksi tepi Sobel, ekstraksi tekstur GLCM) didukung oleh analisis cerdas Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
